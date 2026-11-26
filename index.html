@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Cozinha Ramos — Naturalmente saborosa</title>
+
+<!--
+  Fonte externa: Google Fonts (Fraunces + Work Sans).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ======================= CABEÇALHO ======================= -->
+<header>
+  <div class="nav wrap">
+    <div class="logo">
+      <div class="logo-badge">
+        <img src="assets/logo.png" alt="logotipo">
+      </div>
+      <span class="logo-text">
+        <span class="logo-name">Cozinha Ramos</span>
+        <span class="logo-tagline">naturalmente saborosa</span>
+      </span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#cardapio">Cardápio</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <a class="nav-cta" href="#cardapio">Fazer pedido</a>
+  </div>
+</header>
+
+<!-- ======================= HERO ======================= -->
+<section class="hero wrap">
+  <div>
+    <h1>Naturalmente saborosa</h1>
+    <p class="lede">Sabor e qualidade que a sua família merece!</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="#cardapio">Ver cardápio de hoje</a>
+      <a class="btn btn-ghost" href="#contato">Falar no WhatsApp</a>
+    </div>
+  </div>
+  <div class="hero-art">
+    <div class="hero-photo-frame">
+      <img
+        src="assets/rubacao.jpg"
+        alt="Tigela de rubação da Cozinha Ramos: arroz e feijão cremosos com carne, queijo coalho em cubos e cebola crocante por cima"
+        width="900" height="900">
+      <svg class="hero-badge" viewBox="0 0 40 40" aria-hidden="true"><use href="#brand-mark"></use></svg>
+    </div>
+  </div>
+</section>
+
+<div class="trust-strip">
+  <div class="wrap">
+    <span><strong>Feito na hora</strong> — sem congelado</span>
+    <span><strong>Entrega em João Pessoa</strong> e região</span>
+    <span><strong>Pedido pelo WhatsApp</strong> — resposta rápida</span>
+  </div>
+</div>
+
+<!-- ======================= SOBRE ======================= -->
+<section class="about wrap" id="sobre">
+  <h2>Sabor que resgata boas memórias</h2>
+  <div class="about-text">
+    <p>A Cozinha Ramos nasceu da vontade de levar o sabor da comida caseira paraibana pra mesa de quem não tem tempo de cozinhar — mas não abre mão de comer bem. Cada marmita sai fresquinha, temperada como em casa.</p>
+   <!-- <p>O cardápio muda pouco porque o que funciona não se mexe: rubação bem temperado, feijoada de dar água na boca e arrumadinho no ponto certo. Pra fechar, cocada cremosa feita artesanalmente e refrigerante geladinho.</p>-->
+  </div>
+</section>
+
+<!-- =======================================================
+     CARDÁPIO
+   ======================================================= -->
+<section class="menu-section wrap" id="cardapio">
+  <div class="menu-head">
+    <div>
+      <h2>Cardápio</h2>
+      <p>Monte seu pedido e finalize direto no WhatsApp — sem cadastro, sem enrolação.</p>
+    </div>
+  </div>
+
+  <div class="plate-list">
+
+    <!-- Prato: Rubação P -->
+    <div class="plate">
+      <div class="plate-badge">
+        <img src="assets/rubacao.jpg" alt="Rubacão P">
+      </div>
+      <div>
+        <div class="plate-name">Rubacão P</div>
+        <div class="plate-desc">Arroz, feijão macassar, carne de sol, nata e queijo coalho.</div>
+      </div>
+      <div class="plate-price">R$ 28,00</div>
+      <div class="qty" data-id="rubacao" data-name="RubacãoP" data-price="28.00">
+        <button type="button" data-action="dec" aria-label="Diminuir Rubação">–</button>
+        <span data-qty>0</span>
+        <button type="button" data-action="inc" aria-label="Aumentar Rubação">+</button>
+      </div>
+    </div>
+
+        <!-- Prato: Rubação G -->
+    <div class="plate">
+      <div class="plate-badge">
+        <img src="assets/rubacao.jpg" alt="Rubacão G">
+      </div>
+      <div>
+        <div class="plate-name">Rubacão G</div>
+        <div class="plate-desc">Arroz, feijão macassar, carne de sol, nata e queijo coalho.</div>
+      </div>
+      <div class="plate-price">R$ 40,00</div>
+      <div class="qty" data-id="rubacao" data-name="RubacãoG" data-price="40.00">
+        <button type="button" data-action="dec" aria-label="Diminuir Rubação">–</button>
+        <span data-qty>0</span>
+        <button type="button" data-action="inc" aria-label="Aumentar Rubação">+</button>
+      </div>
+    </div>
+
+    <!-- Prato: Feijoada P -->
+    <div class="plate">
+      <div class="plate-badge">
+        <img src="assets/Feijoada.jpeg" alt="Feijoada">
+      </div>
+      <div>
+        <div class="plate-name">Feijoada P</div>
+        <div class="plate-desc">Feijão preto, charque, linguiça calabresa, carne bovina, costelinha suína, pé suíno. Acompanha arroz, farofa e couve.</div>
+      </div>
+      <div class="plate-price">R$ 25,00</div>
+      <div class="qty" data-id="feijoada" data-name="FeijoadaP" data-price="25.00">
+        <button type="button" data-action="dec" aria-label="Diminuir Feijoada">–</button>
+        <span data-qty>0</span>
+        <button type="button" data-action="inc" aria-label="Aumentar Feijoada">+</button>
+      </div>
+    </div>
+
+        <!-- Prato: Feijoada G -->
+    <div class="plate">
+      <div class="plate-badge">
+        <img src="assets/Feijoada.jpeg" alt="Feijoada G">
+      </div>
+      <div>
+        <div class="plate-name">Feijoada G</div>
+        <div class="plate-desc">Feijão preto, charque, linguiça calabresa, carne bovina, costelinha suína, pé suíno. Acompanha arroz, farofa e couve.</div>
+      </div>
+      <div class="plate-price">R$ 35,00</div>
+      <div class="qty" data-id="feijoada" data-name="FeijoadaG" data-price="35.00">
+        <button type="button" data-action="dec" aria-label="Diminuir Feijoada">–</button>
+        <span data-qty>0</span>
+        <button type="button" data-action="inc" aria-label="Aumentar Feijoada">+</button>
+      </div>
+    </div>
+
+    <!-- Prato: Arrumadinho -->
+    <div class="plate">
+      <div class="plate-badge">
+        <img src="assets/Arrumadinho.jpeg" alt="Arrumadinho M">
+      </div>
+      <div>
+        <div class="plate-name">Arrumadinho M</div>
+        <div class="plate-desc">Carne de sol, arroz, feijão verde na farofa de cuscuz e vinagrete.</div>
+      </div>
+      <div class="plate-price">R$ 35,00</div>
+      <div class="qty" data-id="arrumadinho" data-name="ArrumadinhoM" data-price="35.00">
+        <button type="button" data-action="dec" aria-label="Diminuir Arrumadinho">–</button>
+        <span data-qty>0</span>
+        <button type="button" data-action="inc" aria-label="Aumentar Arrumadinho">+</button>
+      </div>
+    </div>
+
+        <div class="plate">
+      <div class="plate-badge">
+        <img src="assets/Arrumadinho.jpeg" alt="Arrumadinho G">
+      </div>
+      <div>
+        <div class="plate-name">Arrumadinho G</div>
+        <div class="plate-desc">Carne de sol, arroz, feijão verde na farofa de cuscuz e vinagrete.</div>
+      </div>
+      <div class="plate-price">R$ 59,00</div>
+      <div class="qty" data-id="arrumadinho" data-name="Arrumadinho" data-price="59.00">
+        <button type="button" data-action="dec" aria-label="Diminuir Arrumadinho">–</button>
+        <span data-qty>0</span>
+        <button type="button" data-action="inc" aria-label="Aumentar Arrumadinho">+</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bebidas e sobremesa: trilho horizontal, separado da lista de pratos -->
+  <div class="snack-rail-wrap">
+    <h3>Bebidas e sobremesa</h3>
+    <div class="snack-rail">
+
+      <!-- Refrigerante -->
+      <div class="snack-card">
+        <div class="plate-badge">
+          <img src="assets/lata.jpg" alt="Lata">
+        </div>
+        <h4>Refrigerante lata</h4>
+        <p>Coca-Cola, Guaraná ou Fanta — 350ml gelado.</p>
+        <div class="row">
+          <span class="plate-price">R$ 6,99</span>
+          <div class="qty" data-id="refri-lata" data-name="Refrigerante lata" data-price="6.99">
+            <button type="button" data-action="dec" aria-label="Diminuir Refrigerante lata">–</button>
+            <span data-qty>0</span>
+            <button type="button" data-action="inc" aria-label="Aumentar Refrigerante lata">+</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="snack-card">
+        <div class="plate-badge">
+          <img src="assets/1l.jpeg" alt="1 Litro">
+        </div>
+        <h4>Refrigerante 1L</h4>
+        <p>Coca-Cola, Guaraná ou Fanta — 1L gelado.</p>
+        <div class="row">
+          <span class="plate-price">R$ 11,99</span>
+          <div class="qty" data-id="refri-1l" data-name="Refrigerante 1l" data-price="11.99">
+            <button type="button" data-action="dec" aria-label="Diminuir Refrigerante 1l">–</button>
+            <span data-qty>0</span>
+            <button type="button" data-action="inc" aria-label="Aumentar Refrigerante 1l">+</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cocada cremosa -->
+      <div class="snack-card">
+        <div class="plate-badge">
+          <img src="assets/cocada.jpeg" alt="Cocada">
+        </div>
+        <h4>Cocada cremosa</h4>
+        <p>Receita artesanal, coco fresco e leite condensado.</p>
+        <div class="row">
+          <span class="plate-price">R$ 8,00</span>
+          <div class="qty" data-id="cocada" data-name="Cocada cremosa" data-price="8.00">
+            <button type="button" data-action="dec" aria-label="Diminuir Cocada cremosa">–</button>
+            <span data-qty>0</span>
+            <button type="button" data-action="inc" aria-label="Aumentar Cocada cremosa">+</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- =======================================================
+     BARRA DE PEDIDO FLUTUANTE
+   ======================================================= -->
+<div class="order-bar" id="order-bar">
+  <span class="count" id="order-count">0 itens</span>
+  <span class="total" id="order-total">R$ 0,00</span>
+  <button type="button" class="btn btn-primary" id="order-cta">Pedir no WhatsApp</button>
+</div>
+
+<!-- =======================================================
+     FORMULÁRIO DE ENTREGA
+   ======================================================= -->
+<dialog id="checkout-dialog" class="checkout-dialog">
+  <form method="dialog" id="checkout-form">
+    <h3>Finalizar pedido</h3>
+    <p class="checkout-summary" id="checkout-summary"></p>
+
+    <div class="field-grid-2">
+      <div class="field-row">
+        <label for="field-nome">Nome</label>
+        <input type="text" id="field-nome" name="nome" autocomplete="given-name" required>
+      </div>
+      <div class="field-row">
+        <label for="field-sobrenome">Sobrenome</label>
+        <input type="text" id="field-sobrenome" name="sobrenome" autocomplete="family-name" required>
+      </div>
+    </div>
+
+    <div class="field-row">
+      <label for="field-cep">
+        CEP
+        <span class="field-hint" id="cep-hint"></span>
+      </label>
+      <input type="text" id="field-cep" name="cep" inputmode="numeric" maxlength="9"
+             placeholder="00000-000" autocomplete="postal-code" required>
+      <!-- Preenchido pelo script.js assim que o bairro é conhecido
+           (ver buscarTaxaDeEntrega, em script.js) -->
+      <p class="delivery-fee-hint" id="delivery-fee-hint"></p>
+    </div>
+
+    <div class="field-row">
+      <label for="field-logradouro">Logradouro</label>
+      <input type="text" id="field-logradouro" name="logradouro" autocomplete="address-line1" required>
+    </div>
+
+    <div class="field-grid-2">
+      <div class="field-row">
+        <label for="field-numero">Número</label>
+        <input type="text" id="field-numero" name="numero" inputmode="numeric" required>
+      </div>
+      <div class="field-row">
+        <label for="field-complemento">Complemento</label>
+        <input type="text" id="field-complemento" name="complemento" maxlength="200" placeholder="Apto, bloco, ponto de referência...">
+      </div>
+    </div>
+
+    <div class="field-row">
+      <label for="field-observacoes">
+        Observações
+        <span class="char-count" id="obs-count">0/200</span>
+      </label>
+      <textarea id="field-observacoes" name="observacoes" maxlength="200" rows="3" placeholder="Opcional"></textarea>
+    </div>
+
+    <div class="checkout-actions">
+      <button type="button" class="btn btn-ghost" id="checkout-cancel">Cancelar</button>
+      <button type="submit" class="btn btn-primary" id="checkout-submit">Enviar pedido no WhatsApp</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- ======================= RODAPÉ ======================= -->
+<footer id="contato">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">Cozinha Ramos</div>
+        <p>Comida caseira paraibana, feita todos os dias e entregue quentinha em João Pessoa.</p>
+      </div>
+      <div>
+        <h3>Contato</h3>
+        <ul class="footer-list">
+          <li><a id="footer-whatsapp" href="https://wa.me/5583991754346">(83) 99175-4346</a></li>
+          <li><a href="https://www.instagram.com/cozinharamosjp" target="_blank" rel="noopener">@cozinharamosjp</a></li>
+          <li><a href="https://share.google/O2lNBJS66810r3DKb" target="_blank" rel="noopener">Nossa Localização</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Horário</h3>
+        <ul class="footer-list">
+          <li>Sábado e Domingo</li>
+          <li>11h às 14h — almoço</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Cozinha Ramos — João Pessoa, PB</span>
+      <span><a href="https://github.com/3lyge" >Levi Almeida - 3lyge</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="script/script.js"></script>
+</body>
+</html>
